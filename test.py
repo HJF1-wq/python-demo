@@ -1,2 +1,2 @@
-import sys
-print(sys.executable)
+name = input('please enter your name: ')
+print('hello,world',name)
